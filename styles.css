@@ -1,0 +1,117 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+header {
+    background-color: #4CAF50;
+    color: white;
+    text-align: center;
+    padding: 3em;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 3.2em;
+}
+
+header p {
+    font-size: 1.3em;
+}
+
+main {
+    padding: 2em;
+    max-width: 800px;
+    margin: auto;
+}
+
+section {
+    margin-bottom: 3em;
+    background-color: white;
+    padding: 2em;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+section h2 {
+    text-decoration: underline;
+    color: #4CAF50;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+li {
+    background-color: #e8f5e9;
+    margin-bottom: 1em;
+    padding: 1em;
+    border-left: 5px solid #4CAF50;
+}
+
+address {
+    font-style: normal;
+    line-height: 1.6;
+}
+
+footer {
+    text-align: center;
+    padding: 1em;
+    background-color: #333;
+    color: white;
+}
+
+.bible-quote {
+    /* Alinea la cita a la derecha del contenedor. */
+    text-align: right;
+    /* Reduce el tamaño de la letra para que se vea más sutil. */
+    font-size: 0.8em;
+    /* Pone la letra en cursiva. */
+    font-style: italic;
+    /* Usa un color más claro para que no destaque tanto. */
+    color: #ffffff;
+    /* Añade un poco de transparencia. */
+    opacity: 0.6;
+}
+
+section h3 {
+    color: #4CAF50;
+}
+
+
+/* Usamos Flexbox para alinear el botón y el título en la misma línea */
+.productos-header {
+    display: flex;
+    align-items: center; /* Alinea los elementos verticalmente */
+    gap: 1.5em; /* Espacio entre el botón y el título */
+    margin-bottom: 1em; /* Espacio debajo del encabezado */
+}
+
+/* Estilo para el botón */
+#toggleButton {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 1.5px 4px;
+    font-size: 1em;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+#toggleButton:hover {
+    background-color: #45a049;
+}
+
+/* Esta es la clase clave para ocultar la lista */
+.hidden {
+    display: none;
+}
+
+a {
+    color: #000000;   
+    text-decoration: none;
+}
